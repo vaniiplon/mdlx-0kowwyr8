@@ -1,0 +1,9 @@
+- name: pwn1
+  url: https://raw.githubusercontent.com/vaniiplon/mdlx-0kowwyr8/main/evil.zip
+  urls: []
+  description: pwn1 test model
+  license: MIT
+  tags: []
+  overrides:
+    backend: llama-cpp
+  files: []

